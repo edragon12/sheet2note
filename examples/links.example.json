@@ -1,0 +1,48 @@
+{
+  "terms": [
+    {
+      "name": "Back Squat",
+      "aliases": ["back squats", "squat"],
+      "match": "word",
+      "links": [
+        {"title": "Back squat technique video", "url": "https://example.com/videos/back-squat"}
+      ],
+      "sections": {
+        "Standards": ["Feet about shoulder width, toes slightly out", "Hips descend below parallel", "Knees track over toes"],
+        "Tips": ["Brace your trunk before each rep"]
+      },
+      "scaling": ["Goblet squat", "Box squat"]
+    },
+    {
+      "name": "Push-up",
+      "aliases": ["push up", "push ups", "pushups"],
+      "links": [
+        {"title": "Push-up demo", "url": "https://example.com/videos/push-up"},
+        {"title": "Push-up scaling guide", "url": "https://example.com/guides/push-up-scaling"}
+      ],
+      "sections": {
+        "Standards": ["Body stays in one straight line", "Chest touches the floor, arms lock out at the top"]
+      },
+      "scaling": ["Incline push-up", "Knee push-up"]
+    },
+    {
+      "name": "Run",
+      "aliases": ["running"],
+      "match": "count",
+      "links": ["https://example.com/videos/running-form"],
+      "tips": ["Relax the shoulders", "Land under your hips"]
+    },
+    {
+      "name": "Plank",
+      "aliases": ["plank hold"],
+      "url": "https://example.com/videos/plank",
+      "standards": ["Elbows under shoulders", "Hips level, glutes engaged"]
+    },
+    {
+      "name": "Rowing",
+      "aliases": ["row"],
+      "match": "count",
+      "links": [{"title": "Rowing technique", "url": "https://example.com/videos/rowing"}]
+    }
+  ]
+}
