@@ -1,0 +1,7 @@
+{
+  "title": "Training Session {date}",
+  "source": {"type": "xlsx", "path": "training_plan.xlsx", "sheet": "Plan", "range": "A2:B6", "layout": "sections"},
+  "links": {"library": "links.example.json", "reference_guide": true},
+  "style": {"font_family": "Verdana", "font_size": 18},
+  "destination": {"type": "apple_notes", "folder": "Training"}
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Training Session {date}",
+  "source": {
+    "type": "csv",
+    "path": "training_plan.csv",
+    "range": "A2:B6",
+    "layout": "sections"
+  },
+  "sections": {
+    "order": [
+      "Briefing",
+      "Warm-up",
+      "Main Session",
+      "Cool Down"
+    ],
+    "aliases": {
+      "Warm-up": [
+        "warm.?up"
+      ],
+      "Cool Down": [
+        "cool.?down"
+      ]
+    },
+    "default_section": null,
+    "keep_unlisted": "original"
+  },
+  "links": {
+    "library": "links.example.json",
+    "inline": true,
+    "reference_guide": true,
+    "guide_title": "Reference Guide",
+    "exclude_sections": [
+      "Briefing",
+      "Warm-up",
+      "Cool Down"
+    ],
+    "dedupe": true
+  },
+  "style": {
+    "font_family": "Verdana",
+    "font_size": 18,
+    "title_in_body": false
+  },
+  "destination": {
+    "type": "file",
+    "path": "build/training_session.html"
+  }
+}

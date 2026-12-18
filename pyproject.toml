@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-to-notes"
+version = "1.0.0"
+description = "Copy content from spreadsheets (CSV, Excel, Google Sheets), Word documents, or text/Markdown into Apple Notes, Notion, or files, with configurable link enrichment."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+xlsx = ["openpyxl>=3.1"]
+docx = ["python-docx>=1.1"]
+all = ["openpyxl>=3.1", "python-docx>=1.1"]
+dev = ["pytest>=8", "openpyxl>=3.1", "python-docx>=1.1"]
+
+[project.scripts]
+doc-to-notes = "doc_to_notes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

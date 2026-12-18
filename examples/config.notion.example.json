@@ -1,0 +1,6 @@
+{
+  "title": "Skills Session Notes",
+  "source": {"type": "docx", "path": "session_plan.docx"},
+  "links": {"library": "links.example.json", "inline": false, "reference_guide": true},
+  "destination": {"type": "notion", "parent_page_id": "YOUR_PARENT_PAGE_ID"}
+}
