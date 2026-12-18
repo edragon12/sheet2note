@@ -11,6 +11,16 @@ it to **Apple Notes**, **Notion**, or an **HTML/Markdown file** (for Obsidian, p
 - Renders to HTML (styled font/size, e.g. for Apple Notes), Markdown, and Notion blocks with clickable rich-text links
 - `--dry-run` everywhere
 
+## Screenshots
+
+### CLI (`list-adapters` and `sync --dry-run`)
+
+<img src="docs/screenshot-cli.png" alt="CLI (list-adapters and sync --dry-run)" width="760">
+
+### Rendered note with inline links and Reference Guide
+
+<img src="docs/screenshot-rendered-note.png" alt="Rendered note with inline links and Reference Guide" width="440">
+
 ## Install
 
 ```bash
